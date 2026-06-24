@@ -1,0 +1,56 @@
+.header {
+  display: flex;
+  position: sticky;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  top: 10px;
+  z-index: 9999;
+}
+
+.filterBlock {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  padding: 0 20px;
+  flex: 1;
+  height: 80px;
+  box-sizing: border-box;
+  background: var(--color-surface);
+}
+
+.searchBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 20px;
+  width: 500px;
+  height: 80px;
+  box-sizing: border-box;
+  background: var(--color-surface);
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 1);
+  white-space: nowrap;
+}
+
+.searchLabel {
+  text-transform: none;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.searchInput {
+  flex: 1;
+}
